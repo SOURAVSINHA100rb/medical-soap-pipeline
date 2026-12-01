@@ -1,0 +1,67 @@
+{
+  "audio": "sample_dictation.mp3",
+  "models": {
+    "transcription": "qwen/qwen3.8-omni-flash",
+    "soap": "qwen/qwen3.8-omni-flash",
+    "validation": "qwen/qwen3.8-omni-flash"
+  },
+  "total_cost_usd": 0.005353,
+  "calls": [
+    {
+      "step": "transcribe_chunk_00",
+      "model": "qwen/qwen3.8-omni-flash",
+      "prompt_tokens": 1414,
+      "completion_tokens": 497,
+      "cost_usd": 0.00044569
+    },
+    {
+      "step": "transcribe_chunk_01",
+      "model": "qwen/qwen3.8-omni-flash",
+      "prompt_tokens": 1492,
+      "completion_tokens": 518,
+      "cost_usd": 0.00046726
+    },
+    {
+      "step": "transcribe_chunk_02",
+      "model": "qwen/qwen3.8-omni-flash",
+      "prompt_tokens": 1504,
+      "completion_tokens": 571,
+      "cost_usd": 0.00049397
+    },
+    {
+      "step": "transcribe_chunk_03",
+      "model": "qwen/qwen3.8-omni-flash",
+      "prompt_tokens": 1498,
+      "completion_tokens": 396,
+      "cost_usd": 0.00041082
+    },
+    {
+      "step": "transcribe_chunk_04",
+      "model": "qwen/qwen3.8-omni-flash",
+      "prompt_tokens": 1466,
+      "completion_tokens": 485,
+      "cost_usd": 0.00044785
+    },
+    {
+      "step": "transcribe_chunk_05",
+      "model": "qwen/qwen3.8-omni-flash",
+      "prompt_tokens": 984,
+      "completion_tokens": 242,
+      "cost_usd": 0.00026134
+    },
+    {
+      "step": "generate_soap",
+      "model": "qwen/qwen3.8-omni-flash",
+      "prompt_tokens": 3692,
+      "completion_tokens": 3623,
+      "cost_usd": 0.00225661
+    },
+    {
+      "step": "validate_objective",
+      "model": "qwen/qwen3.8-omni-flash",
+      "prompt_tokens": 656,
+      "completion_tokens": 1002,
+      "cost_usd": 0.00056934
+    }
+  ]
+}

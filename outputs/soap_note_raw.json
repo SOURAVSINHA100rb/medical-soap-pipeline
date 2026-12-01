@@ -1,0 +1,164 @@
+{
+  "notes": [
+    {
+      "patient": {
+        "identifier": "",
+        "age": "",
+        "sex": "Female"
+      },
+      "encounter_summary": "Initial evaluation for progressive right lateral elbow pain of several months' duration, likely related to repetitive occupational strain.",
+      "subjective": [
+        {
+          "statement": "Reports pain on the outside of the right elbow, first noticed several months ago, recently worsening.",
+          "evidence": "I've had this pain on the outside of my, uh, right elbow now. It's it's I first started knowing noticing it several months ago, but, uh, recently it's just been more painful."
+        },
+        {
+          "statement": "No identifiable trauma or trigger; pain noticed more at end of work.",
+          "evidence": "No, there wasn't any any trauma or any uh triggers that that I noticed. I was just um feeling it uh a bit more at the end of of work."
+        },
+        {
+          "statement": "Rest improves pain; ibuprofen helps and is used to get through work when pain is bad enough.",
+          "evidence": "if I'm just resting the the elbow, um, it makes it better. And I've tried uh things like ibuprofen, um, which has helped with the the pain. I'll I'll do that for um helping I get through work sometimes if the the pain's bad enough."
+        },
+        {
+          "statement": "Pain quality is achy, sometimes sharp depending on movement.",
+          "evidence": "it's achy and then sometimes depending on the the movement, it can get it can be sharp as well."
+        },
+        {
+          "statement": "Worsened by wrist flexion (bending wrist down), picking up or holding heavy objects; works on a production line with repetitive tasks.",
+          "evidence": "like really it's mostly uh movements at my wrist. If I'm bending my wrist down, uh, I can I can feel it. Or um if I'm having to pick things up uh or hold heavy objects at work. I do a lot of repetitive uh things at at work. I work on a line."
+        },
+        {
+          "statement": "Pain severity 4/10.",
+          "evidence": "It it is about a four."
+        },
+        {
+          "statement": "First episode of this type of pain; never experienced before.",
+          "evidence": "Uh, no, I haven't."
+        },
+        {
+          "statement": "Pain has been getting worse over the past several months.",
+          "evidence": "Uh, it's been getting worse."
+        },
+        {
+          "statement": "Tried OTC topical ointments which helped take the edge off slightly.",
+          "evidence": "I tried some, um, uh, some stuff that you can get at the, the, um, drugstore, and it did help take the edge off a little bit."
+        },
+        {
+          "statement": "Full ROM of right elbow and hand; able to manage daily tasks but pain becoming an issue at work.",
+          "evidence": "I have full range of motion of both the, the elbow and, uh, hand. ... I've been, uh, been able to manage so far at work, but, um, it is starting to become an issue, um, with my job."
+        },
+        {
+          "statement": "Pain localized to lateral right elbow only; patient is right-handed.",
+          "evidence": "it's just right there on the, the outside of my right elbow, and it's really annoying because I'm right-handed as well."
+        },
+        {
+          "statement": "No radiation of pain; no numbness, tingling, or cold sensation in the arm.",
+          "evidence": "no, I kind of just feel it right over that, that one spot. ... No, no, no numbness or tingling. ... No, I, my, I haven't had anything like that."
+        },
+        {
+          "statement": "No other systemic symptoms: weight stable, no fevers/chills, no fatigue, no rashes, no sensory changes, no respiratory/cardiac/GI/urinary/neurological symptoms.",
+          "evidence": "No, my weight's been stable over these last few months. ... No, I haven't had any fevers or chills. ... no, my energy's been good. ... no rashes. ... No changes there. ... No. ... Nothing like that. ... No. ... No, I haven't had any nausea or vomiting. ... No, I haven't had any urinary uh symptoms. ... No."
+        },
+        {
+          "statement": "Otherwise healthy; no long-standing medical conditions.",
+          "evidence": "I'm healthy."
+        },
+        {
+          "statement": "Past surgical history: C-section approximately 17 years ago, non-emergency.",
+          "evidence": "I had a surgery for a C-section for my son, but that's it. ... That was about 17 years ago. ... No, it was not."
+        },
+        {
+          "statement": "Current medications: Tylenol and Advil (ibuprofen) PRN for pain.",
+          "evidence": "No, I've just been taking Tylenol and Advil for the pain."
+        },
+        {
+          "statement": "Up to date on immunizations; no known allergies.",
+          "evidence": "I am, yes. ... Uh, no allergies."
+        },
+        {
+          "statement": "No family history of skeletal/muscular, neurological, or autoimmune conditions.",
+          "evidence": "Um, no, nothing like that in the family. ... Um, no neurological issues in the family. ... Uh, nope, nothing like that."
+        },
+        {
+          "statement": "Non-smoker, no marijuana use; alcohol ~1 glass of wine/week.",
+          "evidence": "no, I haven't smoked before. ... No, I, I don't use that. ... yeah, I'll have a glass of wine every once in a while, but maybe just one, one a week."
+        },
+        {
+          "statement": "No recent sick contacts or travel.",
+          "evidence": "no, I haven't been around anybody who's been sick. ... nope, I've been at home."
+        }
+      ],
+      "objective": [
+        {
+          "statement": "Virtual exam (patient-performed, clinician-guided): No redness or swelling noted over right elbow.",
+          "evidence": "Uh, no, I don't."
+        },
+        {
+          "statement": "No deformity or asymmetry compared to contralateral elbow; no skin changes.",
+          "evidence": "No, it looks, it looks the same. ... Uh, no."
+        },
+        {
+          "statement": "Tenderness to palpation over lateral aspect of right elbow.",
+          "evidence": "Uh, there is pain at the lateral uh lateral elbow."
+        },
+        {
+          "statement": "No tenderness over medial elbow, forearm, or biceps.",
+          "evidence": "No pain. ... Uh, no, no pain."
+        },
+        {
+          "statement": "No warmth over lateral elbow.",
+          "evidence": "No."
+        },
+        {
+          "statement": "Pain with resisted wrist extension with elbow in full extension.",
+          "evidence": "Now I am going to get you to um extend your wrist. Okay. And then keep your elbow in full extension as well. Does that hurt? It does, yeah."
+        },
+        {
+          "statement": "Pain with resisted wrist flexion with elbow in full extension.",
+          "evidence": "How about when you flex your wrist with the elbow still in full extension? It does, yeah, that hurts as well."
+        },
+        {
+          "statement": "No pain with elbow flexion, shoulder extension, shoulder adduction, or forearm pronation/supination.",
+          "evidence": "No, that doesn't cause any pain. ... No, nothing there. That feels fine. ... That feels normal. ... No, that doesn't really cause any pain, pronation and supination."
+        }
+      ],
+      "assessment": [
+        {
+          "statement": "Probable lateral epicondylitis (tennis elbow), likely secondary to repetitive strain at work with continuous contraction of wrist extensor muscle group.",
+          "evidence": "right now it seems like you may have a case of something called, um, lateral epicondylitis. So, it's also known as, uh, tennis elbow. ... it could be like a repetitive strain at work, um, and like continuous contraction of your wrist extensor muscle group there."
+        }
+      ],
+      "plan": [
+        {
+          "statement": "No imaging indicated: no trauma history, fracture not suspected.",
+          "evidence": "I don't think it is necessary because it doesn't seem like there was any trauma and I'm not too worried about any fractures."
+        },
+        {
+          "statement": "Activity modification at work: avoid repetitive use of extensor forearm muscles.",
+          "evidence": "we recommend some activity modification. So, um, at work, not doing things that are too repetitive, especially if it's using those, um, extensor forearm muscles."
+        },
+        {
+          "statement": "Use compression sleeve.",
+          "evidence": "you can use some, use a compression sleeve as well."
+        },
+        {
+          "statement": "Continue Tylenol or NSAIDs for pain management.",
+          "evidence": "Continue taking Tylenol or NSAIDs for the pain."
+        },
+        {
+          "statement": "Physical therapy to increase mobility and strength in affected arm.",
+          "evidence": "really important is physical therapy, um, to increase mobility and strength in that arm."
+        },
+        {
+          "statement": "Apply ice for pain and swelling as needed.",
+          "evidence": "you can apply things like ice, um, to it for like the pain and swelling if you see any."
+        },
+        {
+          "statement": "Prognosis: expected resolution in 6 months to 2 years at most; typically resolves in a couple months with PT, compression, and splinting.",
+          "evidence": "it should resolve in about six months to two years at most. Uh, but normally it does, um, go away in a couple months with, with some physical therapy and the, the compression and splints if you choose to do that."
+        }
+      ]
+    }
+  ]
+}

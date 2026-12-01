@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Personal interview notes (not part of the submission)
+INTERVIEW_PREP.md
+
+# Environments and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Intermediate audio chunks (regenerated on every run)
+outputs/chunks/

@@ -1,0 +1,4 @@
+openai>=1.40        # OpenAI-compatible client, pointed at OpenRouter (brings pydantic)
+pydantic>=2.6       # SOAP schema + validation
+jupyter             # only needed to open/run the notebook
+# System requirement: ffmpeg (audio splitting)
