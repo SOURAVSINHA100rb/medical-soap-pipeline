@@ -3,13 +3,42 @@
 Takes a physician's audio dictation, transcribes it verbatim, and turns it into a
 structured, validated **SOAP** note (Subjective, Objective, Assessment, Plan).
 
+## Architecture
+
+```mermaid
+flowchart LR
+    IN(["🎙️ Doctor-patient<br/>audio recording"])
+    S1["① Split<br/>cut audio into ~2.5 min<br/>pieces at natural pauses"]
+    S2["② Transcribe<br/>AI writes down every<br/>word, word for word"]
+    S3["③ Write SOAP note<br/>AI sorts facts into<br/>S · O · A · P"]
+    S4["④ Check<br/>catch patient claims in O<br/>and unsupported facts"]
+    OUT(["📄 Transcript +<br/>validated SOAP note"])
+    AI[("☁️ OpenRouter<br/>Qwen omni model")]
+
+    IN --> S1 --> S2 --> S3 --> S4 --> OUT
+    S2 -.-> AI
+    S3 -.-> AI
+    S4 -.-> AI
+
+    classDef io fill:#e8f1ff,stroke:#3b82f6,color:#0b2545
+    classDef step fill:#ffffff,stroke:#64748b,color:#0f172a
+    classDef cloud fill:#fff7e6,stroke:#f59e0b,color:#4a2c00
+    class IN,OUT io
+    class S1,S2,S3,S4 step
+    class AI cloud
 ```
-audio.mp3 ─► ffmpeg (split at pauses) ─► LLM transcription ─► transcript_raw.txt
-                                                              │
-                                    LLM + strict JSON schema ◄┘
-                                                              │
-                     rules + LLM review (S/O check), grounding ─► soap_note.json / .md
-```
+
+| Step | What happens | Code | Output |
+|---|---|---|---|
+| ① Split | `ffmpeg` cuts the recording into ~150 s chunks at natural pauses, so no word is cut in half | `audio.py` | `outputs/chunks/` |
+| ② Transcribe | Each chunk is transcribed verbatim with a medical-transcriptionist prompt; the end of the previous chunk is passed as context | `transcribe.py` | `transcript_raw.txt` |
+| ③ Write SOAP note | The transcript is sorted into S/O/A/P as strict JSON, with a supporting quote for every line | `soap.py`, `prompts.py` | `soap_note_raw.json` |
+| ④ Check | Patient-reported items in Objective are moved to Subjective (rules + LLM review); lines whose quote isn't in the transcript are flagged | `validation.py` | `soap_note.json`, `soap_note.md`, `validation_report.json` |
+
+Steps ②–④ use one model (`qwen/qwen3.8-omni-flash` via OpenRouter); a full run on the
+13¾-minute sample costs about **$0.005**. See [ARCHITECTURE.md](ARCHITECTURE.md) for detailed
+diagrams: components, sequence, chunking, validation logic, data model and production
+scaling.
 
 ## Quick start
 
